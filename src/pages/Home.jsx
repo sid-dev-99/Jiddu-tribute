@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import DailyReflection from '../components/DailyReflection';
 import Awareness from '../components/Awareness';
 import ScrollReveal from '../components/ScrollReveal';
@@ -35,7 +36,7 @@ const Home = () => {
                                 Jiddu Krishnamurti was a philosopher, speaker and writer. In his early life, he was groomed to be the new World Teacher, but later rejected this mantle and withdrew from the Theosophical organization behind it. His interests included psychological revolution, the nature of mind, meditation, inquiry, human relationships, and bringing about radical change in society.
                             </p>
                             <div className="text-center" style={{ marginTop: 'var(--spacing-md)' }}>
-                                <a href="/about" className="btn">Read Biography</a>
+                                <Link to="/about" className="btn">Read Biography</Link>
                             </div>
                         </div>
                     </div>
