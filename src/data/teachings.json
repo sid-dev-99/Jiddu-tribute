@@ -1,0 +1,50 @@
+[
+    {
+        "id": "fear",
+        "title": "Fear",
+        "description": "Fear is one of the greatest problems in life. A mind that is caught in fear lives in confusion, in conflict, and therefore must be violent, distorted, and aggressive.",
+        "videoUrl": "https://www.youtube.com/results?search_query=jiddu+krishnamurti+fear"
+    },
+    {
+        "id": "love",
+        "title": "Love",
+        "description": "Love is not a reaction. If I love you because you love me, that is mere trade, a thing to be bought in the market; it is not love. To love is not to ask anything in return.",
+        "videoUrl": "https://www.youtube.com/results?search_query=jiddu+krishnamurti+love"
+    },
+    {
+        "id": "freedom",
+        "title": "Freedom",
+        "description": "Freedom is not a reaction; freedom is not a choice. It is man's pretence that because he has choice he is free. Freedom is pure observation without direction.",
+        "videoUrl": "https://www.youtube.com/results?search_query=jiddu+krishnamurti+freedom"
+    },
+    {
+        "id": "meditation",
+        "title": "Meditation",
+        "description": "Meditation is not a means to an end. It is both the means and the end. Meditation is a state of mind which looks at everything with complete attention, totally, not just parts of it.",
+        "videoUrl": "https://www.youtube.com/results?search_query=jiddu+krishnamurti+meditation"
+    },
+    {
+        "id": "death",
+        "title": "Death",
+        "description": "To die is to have a mind that is completely empty of itself, empty of its daily longings, pleasures, and agonies. Death is a renewal, a mutation, in which thought does not function at all.",
+        "videoUrl": "https://www.youtube.com/results?search_query=jiddu+krishnamurti+death"
+    },
+    {
+        "id": "intelligence",
+        "title": "Intelligence",
+        "description": "Intelligence is the capacity to perceive the essential, the what is; and to awaken this capacity, in oneself and in others, is education.",
+        "videoUrl": "https://www.youtube.com/results?search_query=jiddu+krishnamurti+intelligence"
+    },
+    {
+        "id": "relationship",
+        "title": "Relationship",
+        "description": "Relationship is a mirror in which you can see yourself, not as you would wish to be, but as you are.",
+        "videoUrl": "https://www.youtube.com/results?search_query=jiddu+krishnamurti+relationship"
+    },
+    {
+        "id": "truth",
+        "title": "Truth",
+        "description": "Truth is a pathless land. Man cannot come to it through any organization, through any creed, through any dogma, priest or ritual, not through any philosophical knowledge or psychological technique.",
+        "videoUrl": "https://www.youtube.com/results?search_query=jiddu+krishnamurti+truth"
+    }
+]

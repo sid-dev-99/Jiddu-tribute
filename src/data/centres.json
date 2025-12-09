@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "Rishi Valley Education Centre",
+        "location": "Andhra Pradesh, India",
+        "description": "One of the oldest schools founded by Krishnamurti, located in a drought-prone valley which has been regenerated into a lush forest.",
+        "link": "https://www.rishivalley.org/"
+    },
+    {
+        "id": 2,
+        "name": "Vasanta Vihar / KFI Headquarters",
+        "location": "Chennai, India",
+        "description": "The headquarters of the Krishnamurti Foundation India, housing a study centre and archives.",
+        "link": "https://www.kfionline.org/"
+    },
+    {
+        "id": 3,
+        "name": "Brockwood Park School",
+        "location": "Hampshire, UK",
+        "description": "An international boarding school and centre in the English countryside.",
+        "link": "https://www.brockwood.org.uk/"
+    },
+    {
+        "id": 4,
+        "name": "Oak Grove School",
+        "location": "Ojai, California, USA",
+        "description": "A progressive day and boarding school in Ojai, where Krishnamurti lived for many years.",
+        "link": "https://www.oakgroveschool.org/"
+    },
+    {
+        "id": 5,
+        "name": "Rajghat Besant School",
+        "location": "Varanasi, India",
+        "description": "Located on the banks of the Ganges, this school and centre is a place for study and retreat.",
+        "link": "https://www.rajghatbesantschool.org/"
+    },
+    {
+        "id": 6,
+        "name": "The School KFI",
+        "location": "Chennai, India",
+        "description": "A day school in Chennai known for its unique curriculum and atmosphere.",
+        "link": "https://www.theschoolkfi.org/"
+    }
+]

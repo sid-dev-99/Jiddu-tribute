@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "Freedom from the Known",
+        "year": "1969",
+        "description": "In this book, Krishnamurti shows how we can free ourselves from the burden of the known, which is the past, and thus experience true freedom.",
+        "link": "https://store.kfa.org/products/freedom-from-the-known"
+    },
+    {
+        "id": 2,
+        "title": "The First and Last Freedom",
+        "year": "1954",
+        "description": "A comprehensive introduction to Krishnamurti's thought, with a foreword by Aldous Huxley.",
+        "link": "https://store.kfa.org/products/the-first-and-last-freedom"
+    },
+    {
+        "id": 3,
+        "title": "Think on These Things",
+        "year": "1964",
+        "description": "Examining the nature of culture, education, religion, politics, and tradition, Krishnamurti challenges the very basis of our lives.",
+        "link": "https://store.kfa.org/products/think-on-these-things"
+    },
+    {
+        "id": 4,
+        "title": "Krishnamurti's Notebook",
+        "year": "1976",
+        "description": "A personal journal recording his perceptions of nature and states of consciousness.",
+        "link": "https://store.kfa.org/products/krishnamurtis-notebook"
+    },
+    {
+        "id": 5,
+        "title": "The Awakening of Intelligence",
+        "year": "1973",
+        "description": "A comprehensive record of Krishnamurti's teachings, covering a wide range of topics.",
+        "link": "https://store.kfa.org/products/the-awakening-of-intelligence"
+    },
+    {
+        "id": 6,
+        "title": "Commentaries on Living",
+        "year": "1956",
+        "description": "A series of three books recording Krishnamurti's conversations with individuals from all walks of life.",
+        "link": "https://store.kfa.org/products/commentaries-on-living-series-1"
+    }
+]
